@@ -1,33 +1,28 @@
-### Hi, I'm abmcar 👋
+### Hi, I'm Abmcar
 
-A developer interested in blockchain infrastructure, systems programming, and building tools that scratch my own itch. Currently exploring deterministic virtual machines and Ethereum execution environments.
+Systems & blockchain infrastructure developer focused on Ethereum execution environments, performance research, and practical tooling.
 
+![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 
 ---
 
-#### 🔗 Blockchain & VM Infrastructure
+#### Blockchain & VM Research
 
-Exploring deterministic execution and Ethereum VM internals.
-
+- [prologue](https://github.com/abmcar/prologue) — Issuing Ethereum storage reads when their keys bind (artifact)
 - [DTVM](https://github.com/DTVMStack/DTVM) — DeTerministic Virtual Machine with SmartCogent *(contributor)*
 
-#### 🛠 Tools & Plugins
+#### Developer Tools
 
-Small utilities I built for my own workflow.
+- [IssueResolver](https://github.com/abmcar/IssueResolver) — Chrome extension that suggests and refines next steps for GitHub issues
+- [dsh-skill-manager](https://github.com/abmcar/dsh-skill-manager) — DSH plugin for browsing, installing, and updating skills from skills.sh
 
-- [FrontMatter-Magic](https://github.com/abmcar/FrontMatter-Magic) — Generate Jekyll YAML front matter for Obsidian notes
+#### Game Modding
 
-#### 🎮 Earlier Plugin Work
-
-Minecraft Spigot plugins from my earlier projects.
-
-- [EasyVar](https://github.com/abmcar/EasyVar) — Set variables and execute commands based on their values
-- [EasyMake](https://github.com/abmcar/EasyMake) — Highly customizable crafting plugin
+- [abmcar-ft2-mods](https://github.com/abmcar-ft2-mods) — [FarmTogether2-ModKit](https://github.com/abmcar-ft2-mods/FarmTogether2-ModKit) and QoL mods for Farm Together 2
 
 ---
 
