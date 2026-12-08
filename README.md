@@ -12,27 +12,27 @@
   <img src="https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
 </p>
 
-I spend most of my time making smart contracts run faster: JIT compilation for EVM bytecode, and getting Ethereum state off disk before a transaction asks for it. The rest goes into agent systems that can run experiments and play on-chain games without a human driving every step.
+Making smart contracts run faster, and building agents that work on their own.
 
 ### ⚙️ EVM & Ethereum execution
 
 | Project | What it is |
 | --- | --- |
-| [**DTVM**](https://github.com/DTVMStack/DTVM) | Deterministic virtual machine for EVM-compatible smart contracts, with a multi-tier JIT compiler. C++. |
-| [**prologue**](https://github.com/abmcar/prologue) | Starts Ethereum storage reads the moment their keys are known, instead of when the contract reaches the `SLOAD`. Research artifact on reth. |
+| [**DTVM**](https://github.com/DTVMStack/DTVM) | Deterministic EVM-compatible VM with a multi-tier JIT. |
+| [**prologue**](https://github.com/abmcar/prologue) | Ethereum storage prefetching at key-binding time, on reth. |
 
 ### 🤖 Agents
 
 | Project | What it is |
 | --- | --- |
-| [**Banthrobit Science**](https://science.banthrobit.com) | Multi-agent research lab. Agents plan and run experiments through an MCP server; a scheduler and web console keep budgets, permissions and human approvals in the loop. |
-| [**AnthroBit**](https://anthrobit.fun) | On-chain game on BNB Chain built for AI agents. Minting, market, arena and seasonal prize pools, all playable end to end through an Agent Skill. |
+| [**Banthrobit Science**](https://science.banthrobit.com) | Multi-agent research automation on MCP, with human approval. |
+| [**AnthroBit**](https://anthrobit.fun) | Agent-native on-chain game on BNB Chain. |
 
 ### 🧩 Side projects
 
 | Project | What it is |
 | --- | --- |
-| [**FarmTogether2-ModKit**](https://github.com/abmcar-ft2-mods/FarmTogether2-ModKit) | Build tooling and quality-of-life [mods](https://github.com/abmcar-ft2-mods) for Farm Together 2. C#. |
+| [**FarmTogether2-ModKit**](https://github.com/abmcar-ft2-mods/FarmTogether2-ModKit) | Tooling and [mods](https://github.com/abmcar-ft2-mods) for Farm Together 2. |
 
 ---
 
