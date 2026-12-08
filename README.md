@@ -1,28 +1,28 @@
 ### Hi, I'm Abmcar
 
-Systems & blockchain infrastructure developer focused on Ethereum execution environments, performance research, and practical tooling.
+I build blockchain infrastructure and AI agent systems: JIT compilation for EVM-compatible virtual machines, Ethereum execution performance research, and agent platforms built on MCP.
 
 ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Solidity](https://img.shields.io/badge/-Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
 
 ---
 
-#### Blockchain & VM Research
+#### Blockchain VM & Execution
 
-- [prologue](https://github.com/abmcar/prologue) — Issuing Ethereum storage reads when their keys bind (artifact)
-- [DTVM](https://github.com/DTVMStack/DTVM) — DeTerministic Virtual Machine with SmartCogent *(contributor)*
+- [DTVM](https://github.com/DTVMStack/DTVM) — EVM-compatible deterministic smart-contract VM by Ant Digital Technologies. I work on JIT optimization of 256-bit integer arithmetic; top contributor by commits.
+- [prologue](https://github.com/abmcar/prologue) — Issues Ethereum storage reads as soon as their keys bind, using compile-time symbolic execution on reth (research artifact).
 
-#### Developer Tools
+#### AI Agents
 
-- [IssueResolver](https://github.com/abmcar/IssueResolver) — Chrome extension that suggests and refines next steps for GitHub issues
-- [dsh-skill-manager](https://github.com/abmcar/dsh-skill-manager) — DSH plugin for browsing, installing, and updating skills from skills.sh
+- [Banthrobit Science](https://science.banthrobit.com) — Multi-agent research automation platform: custom MCP server, scheduler and web console. Models pick and review experiments, while budget, concurrency and permissions are enforced in code and researchers approve new runs.
+- [AnthroBit](https://anthrobit.fun) — Agent-native on-chain game on BNB Chain (Solidity, Chainlink VRF). Agents play end to end through an Agent Skill.
 
-#### Game Modding
+#### Competitive Programming
 
-- [abmcar-ft2-mods](https://github.com/abmcar-ft2-mods) — [FarmTogether2-ModKit](https://github.com/abmcar-ft2-mods/FarmTogether2-ModKit) and QoL mods for Farm Together 2
+ICPC Asia Regional (Shenyang) Bronze · CCPC Final (Guilin) Bronze · RoboCom National Final First Prize
 
 ---
 
