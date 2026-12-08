@@ -4,9 +4,9 @@ I build blockchain infrastructure and AI agent systems: JIT compilation for EVM-
 
 ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Solidity](https://img.shields.io/badge/-Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 
 ---
 
@@ -19,10 +19,6 @@ I build blockchain infrastructure and AI agent systems: JIT compilation for EVM-
 
 - [Banthrobit Science](https://science.banthrobit.com) — Multi-agent research automation platform: custom MCP server, scheduler and web console. Models pick and review experiments, while budget, concurrency and permissions are enforced in code and researchers approve new runs.
 - [AnthroBit](https://anthrobit.fun) — Agent-native on-chain game on BNB Chain (Solidity, Chainlink VRF). Agents play end to end through an Agent Skill.
-
-#### Competitive Programming
-
-ICPC Asia Regional (Shenyang) Bronze · CCPC Final (Guilin) Bronze · RoboCom National Final First Prize
 
 ---
 
