@@ -1,7 +1,7 @@
 <h2 align="center">Hi, I'm Abmcar 👋</h2>
 
 <p align="center">
-  Ethereum execution · EVM compilers · AI agents
+  Compilers · Virtual machines · AI agents
 </p>
 
 <p align="center">
@@ -12,9 +12,9 @@
   <img src="https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
 </p>
 
-Most of my work goes into making smart contracts execute faster: JIT-compiling EVM bytecode and fetching Ethereum state before a transaction needs it. Alongside that, I build agent systems that run experiments and play on-chain games with minimal human input.
+Most of my work goes into making programs run faster: JIT compilers, virtual machines, and fetching state before execution needs it. Alongside that, I build agent systems that plan and run real work with minimal human input.
 
-### ⚙️ EVM & Ethereum execution
+### ⚙️ Compilers & runtimes
 
 | Project | What it is |
 | --- | --- |
