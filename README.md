@@ -12,27 +12,27 @@
   <img src="https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
 </p>
 
-Making smart contracts run faster, and building agents that work on their own.
+Most of my work goes into making smart contracts execute faster: JIT-compiling EVM bytecode and fetching Ethereum state before a transaction needs it. Alongside that, I build agent systems that run experiments and play on-chain games with minimal human input.
 
 ### ⚙️ EVM & Ethereum execution
 
 | Project | What it is |
 | --- | --- |
-| [**DTVM**](https://github.com/DTVMStack/DTVM) | Deterministic EVM-compatible VM with a multi-tier JIT. |
-| [**prologue**](https://github.com/abmcar/prologue) | Ethereum storage prefetching at key-binding time, on reth. |
+| [**DTVM**](https://github.com/DTVMStack/DTVM) | A deterministic virtual machine for EVM-compatible smart contracts, featuring a multi-tier JIT compiler written in C++. |
+| [**prologue**](https://github.com/abmcar/prologue) | Issues Ethereum storage reads as soon as their keys bind, rather than at `SLOAD` time. A research artifact built on reth. |
 
 ### 🤖 Agents
 
 | Project | What it is |
 | --- | --- |
-| [**Banthrobit Science**](https://science.banthrobit.com) | Multi-agent research automation on MCP, with human approval. |
-| [**AnthroBit**](https://anthrobit.fun) | Agent-native on-chain game on BNB Chain. |
+| [**Banthrobit Science**](https://science.banthrobit.com) | A multi-agent research lab: agents plan and execute experiments through an MCP server, while a scheduler and web console enforce budgets, permissions and human approval. |
+| [**AnthroBit**](https://anthrobit.fun) | An on-chain game on BNB Chain designed for AI agents, with minting, a marketplace, an arena and seasonal prize pools, all playable end to end via an Agent Skill. |
 
 ### 🧩 Side projects
 
 | Project | What it is |
 | --- | --- |
-| [**FarmTogether2-ModKit**](https://github.com/abmcar-ft2-mods/FarmTogether2-ModKit) | Tooling and [mods](https://github.com/abmcar-ft2-mods) for Farm Together 2. |
+| [**FarmTogether2-ModKit**](https://github.com/abmcar-ft2-mods/FarmTogether2-ModKit) | Build tooling and quality-of-life [mods](https://github.com/abmcar-ft2-mods) for Farm Together 2, written in C#. |
 
 ---
 
